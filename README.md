@@ -12,14 +12,14 @@ I balance this core expertise with an intensive commitment to mastering modern w
 
 Here are the technologies I actively work with or am currently mastering, reflecting both my systems foundation and my full-stack ambition:
 
-| Area | Focus | Key Technologies | Key Badges |
-| :---- | :---- | :---- | :---- |
-| **Systems & Core** | **Low-Level/Performance** | C, C++, Embedded Programming, Operating System Internals |  |
-| **Data & Logic** | **Database/Backend** | Java, SQL, MongoDB, TypeScript, Laravel (PHP) |  |
-| **Algorithms** | **Data Structures** | **Graphs**, **Trees** (BSTs), **Hash Tables**, **Linked Lists**, **Stacks & Queues** |  |
-| **Machine Learning** | **NNs & Deep Learning** | TensorFlow, NNs, MNIST (and related libraries) |  |
-| **Web Learning** | **Frontend/UI/UX** | Angular (TypeScript) |  |
-| **Infrastructure** | **CLI/Environment** | **Linux**, Sysadmin, Virtualization, **Git**, CLI Applications, Ricing |  |
+| Area | Focus | Key Technologies |
+| :---- | :---- | :---- | 
+| **Systems & Core** | **Low-Level/Performance** | C, C++, Embedded Programming, Operating System Internals | 
+| **Data & Logic** | **Database/Backend** | Java, SQL, MongoDB, TypeScript, Laravel (PHP) |  
+| **Algorithms** | **Data Structures** | **Graphs**, **Trees** (BSTs), **Hash Tables**, **Linked Lists**, **Stacks & Queues** |  
+| **Machine Learning** | **NNs & Deep Learning** | TensorFlow, NNs, MNIST (and related libraries) |  
+| **Web Learning** | **Frontend/UI/UX** | Angular (TypeScript) |  
+| **Infrastructure** | **CLI/Environment** | **Linux**, Sysadmin, Virtualization, **Git**, CLI Applications, Ricing |  
 
 ### **💡 Development Philosophy & Methodology**
 
