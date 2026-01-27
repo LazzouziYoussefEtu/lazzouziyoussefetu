@@ -1,8 +1,8 @@
-# **Hi \! I'm Lazzouzi Youssef 🛠️💻🚀**
+# **Hi \! I'm Lazzouzi Youssef **
 
 ## **"The foundation is the key. Build systems, not just features. If you can't measure it, you can't improve it."**
 
-### **⚙️ Systems Developer | C/C++ & Embedded Programmer | Infrastructure Enthusiast**
+### ** Systems Developer | C/C++ & Embedded Programmer | Infrastructure Enthusiast**
 
 I am a passionate developer and aspiring engineer, deeply engaged in the study and practice of low-level programming. Operating at the crossroads of hardware, operating systems, and high-performance applications, my core mission is to design and implement highly efficient, reliable, and resource-conscious solutions. I thrive on solving complex problems close to the metal using pure **C/C++** and deep dives into operating system internals, complemented by the robust, scalable architecture offered by **Java**.
 
@@ -21,7 +21,7 @@ Here are the technologies I actively work with or am currently mastering, reflec
 | **Web Learning** | **Frontend/UI/UX** | Angular (TypeScript) |  
 | **Infrastructure** | **CLI/Environment** | **Linux**, Sysadmin, Virtualization, **Git**, CLI Applications, Ricing |  
 
-### **💡 Development Philosophy & Methodology**
+### ** Development Philosophy & Methodology**
 
 "Debugging is twice as hard as writing the code in the first place. Therefore, if you write the code as cleverly as possible, you are, by definition, not smart enough to debug it." – *Kernighan/Plauger.*
 
@@ -43,4 +43,4 @@ My approach is rooted in discipline:
 * **Current Goal (Web):** Gaining proficiency in building full-stack Single Page Applications (SPAs) using **Angular** on the frontend and **Laravel** on the backend. This learning is focused on creating dashboards to visualize real-time data collected from the systems I build.  
 * **Collaboration:** Actively looking for collaborative open-source projects that bridge the low-level system world with high-level web visualization (e.g., open-source system monitoring tools, remote administration dashboards).
 
-### **🤝 Let's Connect – Always Open to Discussion and Collaboration\!**
+### ** Let's Connect – Always Open to Discussion and Collaboration\!**
